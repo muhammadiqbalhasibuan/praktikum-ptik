@@ -1,0 +1,14 @@
+\# Praktikum PTIK
+
+Nama: Muhammad Iqbal Hasibuan
+
+NIM: 2605112012
+
+&#x20;
+
+\## Deskripsi
+
+Repository latihan Git dan GitHub untuk mata kuliah PTIK.
+
+
+
